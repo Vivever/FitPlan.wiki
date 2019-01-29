@@ -1,1 +1,2 @@
-![Screenshot Of Splash Screen](https://photos.google.com/photo/AF1QipN3ZAiz4H8Ht5ljm8FU3CUhxW2cyq6Xt0JwPR4Y)Welcome to the FitPlan wiki!
+![Screenshot Of Splash Screen]![screenshot_2019-01-29-21-43-17-54](https://user-images.githubusercontent.com/44516722/51923195-799e3980-2410-11e9-96f1-3fe0f2e6c5db.png)
+
